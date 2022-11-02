@@ -1,1 +1,3 @@
-Welcome to the ipcat wiki!
+# Home of IpCAT
+
+Link to the IpCAT application
