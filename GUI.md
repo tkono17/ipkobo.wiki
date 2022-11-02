@@ -1,4 +1,8 @@
 # GUI panels
+* Image list
+* Control panel
+* Details panel
+* Message panel
 
 # User actions
 
