@@ -1,8 +1,6 @@
-# IpCAT: Image Processing application
+# GUI panels and actions
 
-## Motivation
-
-## GUI components
+## GUI panels
 
 ## User actions
 
