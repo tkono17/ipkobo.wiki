@@ -43,6 +43,6 @@ Update the view to reflect the state of the model.
 | Action | Description | Arguments |
 |:------ |:----------- |:--------- |
 | updateImageList | | |
-| updateControlPanel | | part (all|image|parameters)|
+| updateControlPanel | | part (all,image,parameters)|
 | updateGallery | | |
 
