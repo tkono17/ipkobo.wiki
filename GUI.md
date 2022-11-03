@@ -7,6 +7,8 @@ Application actions
 | addImage | | |
 | addAnalysis | | |
 | removeImage | | |
+| clear | | |
+| save | | |
 
 ## Action for the analysis
 | Action | Description | Arguments |
