@@ -1,4 +1,4 @@
-# Application commands
+## Application commands
 
 | Method | Arguments | Description |
 |:-------|:----------|:------------|
@@ -9,7 +9,7 @@
 | analysis/setParameter <name> <value> | | |
 | analysis/run | | |
 
-# Methods of the application model
+## Methods of the application model
 The public methods of the application model.
 
 | Method | Arguments | Description |
