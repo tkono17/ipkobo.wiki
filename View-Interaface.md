@@ -27,5 +27,11 @@
   - [ ] GalleryPanel
   - [ ] OutputArea: Text
 
-## GUI actions
-
+## GUI actions (handlers)
+- Menu
+  - menu_xxx_selected
+- List
+- Analysis
+  - setImagesClicked
+- Output
+  - runClicked
