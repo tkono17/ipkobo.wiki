@@ -1,5 +1,3 @@
-# Application structure
-
 ## Basic components
 - Model
 - View <-- (model)
