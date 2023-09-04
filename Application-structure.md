@@ -8,5 +8,5 @@
 - AppCommands (set of static functions, Object class)
 
 ## Methods of each component
-Application Interface, View Interface
+ApplicationInterface, ViewInterface
 
