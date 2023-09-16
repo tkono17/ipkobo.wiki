@@ -14,9 +14,10 @@ The public methods of the application model.
 
 | Method | Arguments | Description |
 |:-------|:----------|:------------|
+| addAnalysis(name, analysis) | | |
 | addImage(imageData) | | |
 | addImagesFromJson(jsonFileName) | | |
-| addAnalysis(name, analysis) | | |
+| selectImages(images) | | |
 | selectAnalysis(name) | | |
 | currentAnalysis() | | |
 
