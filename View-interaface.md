@@ -1,6 +1,14 @@
 # View interface
 
 ## View methods
+- addImageToList()
+- setInputImage()
+- updateParamters()
+- clearGallery()
+- addImageToGallery()
+- outputText()
+
+## GUI builder
 - buildGui()
 - buildMenu()
 - buildListPanel()
@@ -8,12 +16,6 @@
 - buildInputImageFrame()
 - buildParametersPanel()
 - buildOutputPanel()
-- addImageToList()
-- setInputImage()
-- updateParamters()
-- clearGallery()
-- addImageToGallery()
-- outputText()
 
 ## GUI components
 - [ ] Menu
